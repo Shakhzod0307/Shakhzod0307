@@ -8,7 +8,7 @@
 
 I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from Tashkent.
 
-- :telescope: I’m a student of INHA Universitety in Tashkent.
+- :telescope: I graduated at INHA Universitety in Tashkent.
 
 - :seedling: I’m working as a Software Engineer and contributing to frontend and backend for building web applications.
 
